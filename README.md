@@ -16,15 +16,19 @@ I work across the MERN stack, combining modern frontend development with backend
 🛠️ Technical Arsenal
 <div align="center">
 Programming Languages
+  <br/>
 <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,java,html,css&theme=dark" alt="JavaScript, TypeScript, Python, C++, Java, HTML and CSS" />
 <br/>
   Frontend Engineering
+  <br/>
 <img src="https://skillicons.dev/icons?i=react,redux,nextjs,tailwind,bootstrap,mui,vite,sass&theme=dark" alt="React, Redux, Next.js, Tailwind, Bootstrap, Material UI, Vite and Sass" />
 <br/>
   Backend & Databases
+  <br/>
 <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase,postgres,prisma&theme=dark" alt="Node.js, Express, MongoDB, Firebase, PostgreSQL and Prisma" />
 <br/>
   Development Tools & Platforms
+  <br/>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,netlify,vercel,docker,linux,npm&theme=dark&perline=10" alt="Git, GitHub, VS Code, Figma, Postman, Netlify, Vercel, Docker, Linux and npm" /></div>
 <br/>
 🚀 Projects & Engineering Interests
