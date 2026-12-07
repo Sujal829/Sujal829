@@ -17,12 +17,16 @@ I work across the MERN stack, combining modern frontend development with backend
 <div align="center">
 Programming Languages
 <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,java,html,css&theme=dark" alt="JavaScript, TypeScript, Python, C++, Java, HTML and CSS" />
-Frontend Engineering
+<br/>
+  Frontend Engineering
 <img src="https://skillicons.dev/icons?i=react,redux,nextjs,tailwind,bootstrap,mui,vite,sass&theme=dark" alt="React, Redux, Next.js, Tailwind, Bootstrap, Material UI, Vite and Sass" />
-Backend & Databases
+<br/>
+  Backend & Databases
 <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase,postgres,prisma&theme=dark" alt="Node.js, Express, MongoDB, Firebase, PostgreSQL and Prisma" />
-Development Tools & Platforms
+<br/>
+  Development Tools & Platforms
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,netlify,vercel,docker,linux,npm&theme=dark&perline=10" alt="Git, GitHub, VS Code, Figma, Postman, Netlify, Vercel, Docker, Linux and npm" /></div>
+<br/>
 🚀 Projects & Engineering Interests
 Full-Stack Development	Frontend Engineering	Backend Development
 MERN applications	Responsive interfaces	REST APIs
