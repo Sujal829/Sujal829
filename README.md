@@ -6,12 +6,12 @@ I'm a Software Engineer and React Developer based in India, passionate about bui
 
 I work across the MERN stack, combining modern frontend development with backend services and database design to turn ideas into functional products.
 
-🔭 Building modern full-stack web applications
-🌱 Exploring advanced React patterns and system design
-⚡ Focused on clean code, performance and usability
-🤝 Open to collaboration and new opportunities
-🌐 Explore my portfolio
-📫 Reach me at sujaljathar729@gmail.com
+<br/>🔭 Building modern full-stack web applications
+<br/>🌱 Exploring advanced React patterns and system design
+<br/>⚡ Focused on clean code, performance and usability
+<br/>🤝 Open to collaboration and new opportunities
+<br/>🌐 Explore my portfolio
+<br/>📫 Reach me at sujaljathar729@gmail.com
 <br clear="both" /><div align="center"> <img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&height=6&color=0:06B6D4,50:6366F1,100:A855F7" alt="" /> </div>
 🛠️ Technical Arsenal
 <div align="center">
